@@ -18,6 +18,15 @@
 
 **Objective:** To display the current user's location with a pointer on the Google Maps along with its respective  Latitudes and Longitudes.  
 
-**Approach:**
+**Approach:** At First, I have checked the permissions for accessing the Location of the device, Secondly I have called the FusedLocationProviderClient for getting the current location details and finally I have called a method, which determines the Latitude and Longitude details.
 
 **Required Screenshots:**
+Home Page Screenshot:-
+
+![](https://github.com/rahulyerva/ICP5_ClassID-59/blob/master/CS5551-Tutorial-V/Screenshots/HomePage_DP.png)
+
+Location Permission:-
+
+
+
+
