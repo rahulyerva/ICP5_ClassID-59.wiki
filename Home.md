@@ -27,6 +27,32 @@ Home Page Screenshot:-
 
 Location Permission:-
 
+![](https://github.com/rahulyerva/ICP5_ClassID-59/blob/master/CS5551-Tutorial-V/Screenshots/Permissions.png)
+
+Current Location Screenshot:-
+
+![](https://github.com/rahulyerva/ICP5_ClassID-59/blob/master/CS5551-Tutorial-V/Screenshots/Current_Location.png)
+
+Page Displaying Lattitudes & Longitudes:-
+
+![](https://github.com/rahulyerva/ICP5_ClassID-59/blob/master/CS5551-Tutorial-V/Screenshots/Lat_Long.png)
+
+**Code Explanation:-**
+
+In the given source code , I have first written code for checking the permissions for accessing the location of the user, if there are no permissions , then it calls the request permissions method and then inside the updatecurrentLocation()
+method I have called a  mFusedLocationProviderClient() for getting the current location.
+
+![](https://github.com/rahulyerva/ICP5_ClassID-59/blob/master/CS5551-Tutorial-V/Screenshots/Code-1.JPG)
+
+Here , I have added a marker along with the Latitudes and Longitude details.
+
+![](https://github.com/rahulyerva/ICP5_ClassID-59/blob/master/CS5551-Tutorial-V/Screenshots/Code%20-2.JPG)
+
+**References:-**
+
+https://developers.google.com/maps/documentation/android-sdk/current-place-tutorial
+
+
 
 
 
